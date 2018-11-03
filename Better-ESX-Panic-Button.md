@@ -1,3 +1,4 @@
+Doing this Better ESX Panic Button is a better option. All changes will be made in the esx_policejob script.
 ## Step 1
 Put this in the -- Keys Section in client/main.lua
 ```lua
